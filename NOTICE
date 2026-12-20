@@ -1,0 +1,22 @@
+Jane Street Agentic Skills Repository
+Copyright 2026 HARSH SINGH
+
+Unless otherwise noted, repository-authored skills, documentation, examples,
+validation code, and evaluation cases are licensed under Apache-2.0. See
+LICENSE.
+
+Third-party material
+
+- skills/socratic-tutor/SKILL.md is retained from Jane Street's public
+  agent_skills repository (https://github.com/janestreet/agent_skills). It
+  remains Copyright (c) 2026 Jane Street Group, LLC, under its original MIT
+  License, included at skills/socratic-tutor/LICENSE.md. It is not relicensed
+  under Apache-2.0.
+- The assessment rubric, session-state reference, and example session beside
+  the retained tutor are independently authored repository material and are
+  licensed under Apache-2.0.
+- Other cited projects and publications are references only; their original
+  licenses, terms, attribution, and trademarks remain applicable.
+
+This project is independent and is not affiliated with, sponsored by, or
+endorsed by Jane Street Group, LLC.
